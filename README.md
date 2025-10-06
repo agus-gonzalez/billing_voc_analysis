@@ -2,12 +2,11 @@
 
 Este repositorio contiene el análisis de **Billing VOCs**, con métricas para identificar oportunidades de deflexión a autoservicio.
 
-## 📂 Estructura
 billing_voc_analysis/
-├─ Data/ # CSV/Excel (Los datos fueron generados con IA para fines didácticoS)
-├─ Scripts/ # Scripts Python (validación, generación de outputs)
-├─ Outputs/ # Resultados generados (xlsx, png)
-├─ Notebooks/ # Notebooks (SQL → Python → Visualización → ML)
+├─ Data/       # CSV/Excel (Los datos fueron generados con IA para fines didácticos)
+├─ Scripts/    # Scripts Python (validación, generación de outputs)
+├─ Outputs/    # Resultados generados (xlsx, png)
+├─ Notebooks/  # Notebooks (SQL → Python → Visualización → ML)
 └─ README.md
 
 
