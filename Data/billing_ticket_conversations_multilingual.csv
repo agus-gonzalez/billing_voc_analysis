@@ -1,0 +1,301 @@
+ticket_id,date_created,country,language,nature,subtopic,transcript
+330000,2024-11-01,AR,es,Duda Investigativa,cobranzas_tarjeta,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330001,2024-11-01,AR,es,Request,cobranzas_tarjeta,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330002,2024-11-01,BR,pt,Problem/Feedback,facturacion,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330003,2024-11-01,BR,pt,Issue,cobranzas_tarjeta,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330004,2024-11-01,AR,es,Duda Investigativa,planes_precio,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330005,2024-11-01,BR,pt,Duda Investigativa,cobranzas_tarjeta,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330006,2024-11-01,BR,pt,Duda Investigativa,cargos_desconocidos,"01│(14:22:10) Cliente: Olá, vejo uma cobrança de 45 USD no meu cartão que não reconheço
+02│(14:22:25) Tiendanube: Olá! 👋 Te ajudo a revisar essa cobrança. Pode me dar a data da cobrança?
+03│(14:23:05) Cliente: Foi no dia 15 deste mês, por 45.00 USD
+04│(14:23:20) Tiendanube: Perfeito, deixe-me revisar sua conta. Vejo que corresponde ao seu plano Basic
+05│(14:24:15) Cliente: Mas eu tenho o plano Gratuito, nunca contratei o Basic
+06│(14:24:30) Tiendanube: Entendo a confusão. Vejo que foi ativado automaticamente quando você superou os limites
+07│(14:25:45) Cliente: Que limites? Não me notificaram nada
+08│(14:26:00) Tiendanube: Te explico: quando você supera 50 produtos ou 100GB de largura de banda, ativa automaticamente
+09│(14:27:20) Cliente: Ah, entendo. Posso voltar ao plano gratuito?
+10│(14:27:35) Tiendanube: Sim, posso fazer a mudança e processar o reembolso. Procedo?"
+330007,2024-11-01,BR,pt,Duda Investigativa,cambio_medio_pago,"01│(09:15:23) Cliente: Olá, preciso trocar meu cartão de crédito porque expirou
+02│(09:15:45) Tiendanube: Olá! 👋 Te ajudo com a mudança de meio de pagamento. Já tem o novo cartão?
+03│(09:16:12) Cliente: Sim, mas não encontro onde fazer no meu painel
+04│(09:16:30) Tiendanube: Perfeito, te guio passo a passo. Vá em Configurações > Faturamento > Meios de pagamento
+05│(09:17:45) Cliente: Já estou aqui, mas diz que não consegue processar o cartão
+06│(09:18:02) Tiendanube: Isso pode ser por validação. Pode verificar se os dados coincidem exatamente?
+07│(09:19:15) Cliente: Sim, tudo está correto. Há algum problema com minha conta?
+08│(09:19:30) Tiendanube: Não, é normal. Sugiro tentar com outro cartão ou contatar seu banco
+09│(09:20:45) Cliente: Ok, vou tentar com outro cartão. Obrigado pela ajuda
+10│(09:21:00) Tiendanube: Perfeito! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330008,2024-11-01,BR,pt,Duda Investigativa,impuestos,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330009,2024-11-01,BR,pt,Duda Investigativa,facturacion,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330010,2024-11-01,BR,pt,Problem/Feedback,facturacion,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330011,2024-11-01,BR,pt,Duda Investigativa,cambio_medio_pago,"01│(09:15:23) Cliente: Olá, preciso trocar meu cartão de crédito porque expirou
+02│(09:15:45) Tiendanube: Olá! 👋 Te ajudo com a mudança de meio de pagamento. Já tem o novo cartão?
+03│(09:16:12) Cliente: Sim, mas não encontro onde fazer no meu painel
+04│(09:16:30) Tiendanube: Perfeito, te guio passo a passo. Vá em Configurações > Faturamento > Meios de pagamento
+05│(09:17:45) Cliente: Já estou aqui, mas diz que não consegue processar o cartão
+06│(09:18:02) Tiendanube: Isso pode ser por validação. Pode verificar se os dados coincidem exatamente?
+07│(09:19:15) Cliente: Sim, tudo está correto. Há algum problema com minha conta?
+08│(09:19:30) Tiendanube: Não, é normal. Sugiro tentar com outro cartão ou contatar seu banco
+09│(09:20:45) Cliente: Ok, vou tentar com outro cartão. Obrigado pela ajuda
+10│(09:21:00) Tiendanube: Perfeito! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330012,2024-11-01,BR,pt,Duda Investigativa,cargos_desconocidos,"01│(14:22:10) Cliente: Olá, vejo uma cobrança de 45 USD no meu cartão que não reconheço
+02│(14:22:25) Tiendanube: Olá! 👋 Te ajudo a revisar essa cobrança. Pode me dar a data da cobrança?
+03│(14:23:05) Cliente: Foi no dia 15 deste mês, por 45.00 USD
+04│(14:23:20) Tiendanube: Perfeito, deixe-me revisar sua conta. Vejo que corresponde ao seu plano Basic
+05│(14:24:15) Cliente: Mas eu tenho o plano Gratuito, nunca contratei o Basic
+06│(14:24:30) Tiendanube: Entendo a confusão. Vejo que foi ativado automaticamente quando você superou os limites
+07│(14:25:45) Cliente: Que limites? Não me notificaram nada
+08│(14:26:00) Tiendanube: Te explico: quando você supera 50 produtos ou 100GB de largura de banda, ativa automaticamente
+09│(14:27:20) Cliente: Ah, entendo. Posso voltar ao plano gratuito?
+10│(14:27:35) Tiendanube: Sim, posso fazer a mudança e processar o reembolso. Procedo?"
+330013,2024-11-01,AR,es,Problem/Feedback,planes_precio,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330014,2024-11-01,BR,pt,Duda Investigativa,impuestos,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330015,2024-11-01,AR,es,Duda Investigativa,descarga_factura,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330016,2024-11-01,AR,es,Request,cobranzas_tarjeta,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330017,2024-11-01,BR,pt,Duda Investigativa,descarga_factura,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330018,2024-11-01,MX,es,Issue,impuestos,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330019,2024-11-01,BR,pt,Duda Investigativa,facturacion,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330020,2024-11-01,AR,es,Duda Investigativa,cobranzas_tarjeta,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330021,2024-11-01,BR,pt,Duda Investigativa,reembolsos,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330022,2024-11-01,AR,es,Duda Investigativa,facturacion,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330023,2024-11-01,BR,pt,Request,facturacion,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330024,2024-11-01,BR,pt,Request,reembolsos,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330025,2024-11-01,AR,es,Request,facturacion,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330026,2024-11-01,AR,es,Request,descarga_factura,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
+330027,2024-11-01,BR,pt,Duda Investigativa,cargos_desconocidos,"01│(14:22:10) Cliente: Olá, vejo uma cobrança de 45 USD no meu cartão que não reconheço
+02│(14:22:25) Tiendanube: Olá! 👋 Te ajudo a revisar essa cobrança. Pode me dar a data da cobrança?
+03│(14:23:05) Cliente: Foi no dia 15 deste mês, por 45.00 USD
+04│(14:23:20) Tiendanube: Perfeito, deixe-me revisar sua conta. Vejo que corresponde ao seu plano Basic
+05│(14:24:15) Cliente: Mas eu tenho o plano Gratuito, nunca contratei o Basic
+06│(14:24:30) Tiendanube: Entendo a confusão. Vejo que foi ativado automaticamente quando você superou os limites
+07│(14:25:45) Cliente: Que limites? Não me notificaram nada
+08│(14:26:00) Tiendanube: Te explico: quando você supera 50 produtos ou 100GB de largura de banda, ativa automaticamente
+09│(14:27:20) Cliente: Ah, entendo. Posso voltar ao plano gratuito?
+10│(14:27:35) Tiendanube: Sim, posso fazer a mudança e processar o reembolso. Procedo?"
+330028,2024-11-01,BR,pt,Duda Investigativa,descarga_factura,"01│(10:30:15) Cliente: Olá, tenho uma consulta sobre minha fatura
+02│(10:30:30) Tiendanube: Olá! 👋 Te ajudo com sua consulta. Em que posso ajudar?
+03│(10:31:10) Cliente: Não entendo algumas cobranças que aparecem
+04│(10:31:25) Tiendanube: Perfeito, deixe-me revisar sua fatura. Pode me dar mais detalhes?
+05│(10:32:15) Cliente: Sim, há uma cobrança de serviços adicionais que não reconheço
+06│(10:32:30) Tiendanube: Te explico, essa cobrança é por exceder a largura de banda incluída
+07│(10:33:20) Cliente: Ah, entendo. Qual é o limite incluído?
+08│(10:33:35) Tiendanube: No seu plano você tem 100GB incluídos. Usou 150GB este mês
+09│(10:34:25) Cliente: Perfeito, obrigado pelo esclarecimento
+10│(10:34:40) Tiendanube: De nada! Se tiver mais dúvidas, estou aqui. Tenha um bom dia!"
+330029,2024-11-01,AR,es,Duda Investigativa,descarga_factura,"01│(10:30:15) Cliente: Hola, tengo una consulta sobre mi factura
+02│(10:30:30) Tiendanube: ¡Hola! 👋 Te ayudo con tu consulta. ¿En qué puedo ayudarte?
+03│(10:31:10) Cliente: No entiendo algunos cargos que aparecen
+04│(10:31:25) Tiendanube: Perfecto, déjame revisar tu factura. ¿Podrías darme más detalles?
+05│(10:32:15) Cliente: Sí, hay un cargo de servicios adicionales que no reconozco
+06│(10:32:30) Tiendanube: Te explico, ese cargo es por exceder el ancho de banda incluido
+07│(10:33:20) Cliente: Ah, entiendo. ¿Cuál es el límite incluido?
+08│(10:33:35) Tiendanube: En tu plan tienes 100GB incluidos. Usaste 150GB este mês
+09│(10:34:25) Cliente: Perfecto, gracias por la aclaración
+10│(10:34:40) Tiendanube: ¡De nada! Si tienes más dudas, aquí estoy. ¡Que tengas buen día!"
